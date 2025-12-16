@@ -3,6 +3,7 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { ConfigModule } from '@nestjs/config';
 import { CategoriaModule } from './categoria/categoria.module';
 import { ProdutoModule } from './produto/produto.module';
+import { UsuarioModule } from './usuario/usuario.module';
 
 
 @Module({
@@ -21,6 +22,7 @@ import { ProdutoModule } from './produto/produto.module';
     }),
         CategoriaModule,
         ProdutoModule,
+        UsuarioModule,
   ],
   controllers: [],
   providers: [],
