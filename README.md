@@ -1,98 +1,122 @@
-<p align="center">
-  <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
-</p>
+# 🏥 CRUD Farmácia — NestJS
+Projeto Final – Bloco 02 | Generation Brasil
 
-[circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456
-[circleci-url]: https://circleci.com/gh/nestjs/nest
+## 📌 Descrição do Projeto
+Este projeto consiste no desenvolvimento de um Backend para uma Farmácia, utilizando NestJS, com o objetivo de gerenciar Usuários, Produtos e Categorias, seguindo boas práticas de desenvolvimento backend.
 
-  <p align="center">A progressive <a href="http://nodejs.org" target="_blank">Node.js</a> framework for building efficient and scalable server-side applications.</p>
-    <p align="center">
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/v/@nestjs/core.svg" alt="NPM Version" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/l/@nestjs/core.svg" alt="Package License" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/dm/@nestjs/common.svg" alt="NPM Downloads" /></a>
-<a href="https://circleci.com/gh/nestjs/nest" target="_blank"><img src="https://img.shields.io/circleci/build/github/nestjs/nest/master" alt="CircleCI" /></a>
-<a href="https://discord.gg/G7Qnnhy" target="_blank"><img src="https://img.shields.io/badge/discord-online-brightgreen.svg" alt="Discord"/></a>
-<a href="https://opencollective.com/nest#backer" target="_blank"><img src="https://opencollective.com/nest/backers/badge.svg" alt="Backers on Open Collective" /></a>
-<a href="https://opencollective.com/nest#sponsor" target="_blank"><img src="https://opencollective.com/nest/sponsors/badge.svg" alt="Sponsors on Open Collective" /></a>
-  <a href="https://paypal.me/kamilmysliwiec" target="_blank"><img src="https://img.shields.io/badge/Donate-PayPal-ff3f59.svg" alt="Donate us"/></a>
-    <a href="https://opencollective.com/nest#sponsor"  target="_blank"><img src="https://img.shields.io/badge/Support%20us-Open%20Collective-41B883.svg" alt="Support us"></a>
-  <a href="https://twitter.com/nestframework" target="_blank"><img src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&label=Follow" alt="Follow us on Twitter"></a>
-</p>
-  <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
-  [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
+O sistema foi desenvolvido como parte da Atividade Prática – CRUD Farmácia, referente ao Performance Goal Check – Bloco 02 da Generation Brasil.
 
-## Description
+---
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+## 🎯 Objetivo
+Construir uma API REST capaz de:
+- Manipular dados de Usuários
+- Manipular dados de Categorias
+- Manipular dados de Produtos
+- Relacionar Produtos a Categorias e Usuários
+- Aplicar boas práticas de arquitetura e versionamento
 
-## Project setup
+---
 
-```bash
-$ npm install
-```
+## 🛠️ Tecnologias Utilizadas
+- Node.js
+- NestJS
+- TypeScript
+- TypeORM
+- MySQL
+- Class-validator
+- Git e GitHub
+- Insomnia
 
-## Compile and run the project
+---
 
-```bash
-# development
-$ npm run start
+## 🌿 Organização de Branches
 
-# watch mode
-$ npm run start:dev
+- main: branch principal do projeto
+- config: configuração inicial do projeto e banco de dados
+- crud-categoria: CRUD completo de Categoria
+- crud-produto: CRUD completo de Produto com relacionamentos
+- feature-crud-usuario: CRUD completo de Usuário
+- features (opcional): implementações extras
 
-# production mode
-$ npm run start:prod
-```
+---
 
-## Run tests
+## 📦 Funcionalidades
 
-```bash
-# unit tests
-$ npm run test
+### CRUD de Usuário
+- Criar usuário
+- Listar usuários
+- Buscar usuário por ID
+- Buscar usuário por e-mail (usuario)
+- Atualizar usuário
+- Deletar usuário
 
-# e2e tests
-$ npm run test:e2e
+Relacionamento:
+- Um usuário pode estar associado a vários produtos (OneToMany)
 
-# test coverage
-$ npm run test:cov
-```
+---
 
-## Deployment
+### CRUD de Categoria
+- Criar categoria
+- Listar categorias
+- Buscar categoria por ID
+- Buscar categoria por descrição
+- Atualizar categoria
+- Deletar categoria
 
-When you're ready to deploy your NestJS application to production, there are some key steps you can take to ensure it runs as efficiently as possible. Check out the [deployment documentation](https://docs.nestjs.com/deployment) for more information.
+Relacionamento:
+- Uma categoria pode estar associada a vários produtos (OneToMany)
 
-If you are looking for a cloud-based platform to deploy your NestJS application, check out [Mau](https://mau.nestjs.com), our official platform for deploying NestJS applications on AWS. Mau makes deployment straightforward and fast, requiring just a few simple steps:
+---
 
-```bash
-$ npm install -g @nestjs/mau
-$ mau deploy
-```
+### CRUD de Produto
+- Criar produto
+- Listar produtos
+- Buscar produto por ID
+- Buscar produto por nome
+- Atualizar produto
+- Deletar produto
 
-With Mau, you can deploy your application in just a few clicks, allowing you to focus on building features rather than managing infrastructure.
+Relacionamentos:
+- Produto pertence a uma Categoria (ManyToOne)
+- Produto pertence a um Usuário (ManyToOne)
 
-## Resources
+---
 
-Check out a few resources that may come in handy when working with NestJS:
+## 🔗 Relacionamentos Entre Entidades
 
-- Visit the [NestJS Documentation](https://docs.nestjs.com) to learn more about the framework.
-- For questions and support, please visit our [Discord channel](https://discord.gg/G7Qnnhy).
-- To dive deeper and get more hands-on experience, check out our official video [courses](https://courses.nestjs.com/).
-- Deploy your application to AWS with the help of [NestJS Mau](https://mau.nestjs.com) in just a few clicks.
-- Visualize your application graph and interact with the NestJS application in real-time using [NestJS Devtools](https://devtools.nestjs.com).
-- Need help with your project (part-time to full-time)? Check out our official [enterprise support](https://enterprise.nestjs.com).
-- To stay in the loop and get updates, follow us on [X](https://x.com/nestframework) and [LinkedIn](https://linkedin.com/company/nestjs).
-- Looking for a job, or have a job to offer? Check out our official [Jobs board](https://jobs.nestjs.com).
+- Produto → Categoria (ManyToOne)
+- Produto → Usuário (ManyToOne)
+- Categoria → Produto (OneToMany)
+- Usuário → Produto (OneToMany)
 
-## Support
+---
 
-Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
+## 🧪 Testes
+Os endpoints da API foram testados utilizando o Insomnia, validando as operações CRUD e os relacionamentos entre as entidades.
 
-## Stay in touch
+---
 
-- Author - [Kamil Myśliwiec](https://twitter.com/kammysliwiec)
-- Website - [https://nestjs.com](https://nestjs.com/)
-- Twitter - [@nestframework](https://twitter.com/nestframework)
+## ⏱️ Tempo de Desenvolvimento
+Projeto desenvolvido individualmente com tempo máximo de 4 horas e 35 minutos.
 
-## License
+---
 
-Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+## 📚 Boas Práticas Aplicadas
+- Arquitetura em camadas (Controller, Service e Entity)
+- Validação de dados com class-validator
+- Relacionamentos entre entidades com TypeORM
+- Versionamento com Git e GitHub
+- Commits semânticos (feat, fix, etc.)
+- Organização e clareza no código
+
+---
+
+## 👩‍💻 Autora
+Tayene Ramires  
+Estudante de Sistemas de Informação | Desenvolvedora Backend em formação  
+Bootcamp Generation Brasil
+
+---
+
+
