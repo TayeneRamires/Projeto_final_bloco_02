@@ -113,10 +113,8 @@ Projeto desenvolvido individualmente com tempo máximo de 4 horas e 35 minutos.
 ---
 
 ## 👩‍💻 Autora
-Tayene Ramires  
-Estudante de Sistemas de Informação | Desenvolvedora Backend em formação  
-Bootcamp Generation Brasil
-
----
+**Tayene Ramires**  
+Estudante de Sistemas de Informação | Full Stack em formação  
+JavaScript • TypeScript • Node.js • NestJS • HTML • CSS • SQL
 
 
